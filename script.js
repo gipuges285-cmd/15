@@ -1,3 +1,4 @@
+alert("SCRIPT OK");
 //Prevent right click
 document.oncontextmenu = () =>{
     alert("Stealing is a great sin, so be careful. 🚫 If you need the code, please contact me.")
@@ -28,6 +29,7 @@ if(e.ctrlKey && e.key =="c") {
         alert("Dont try to past anything to other page sources")
         return false
     }
+
 
 
 
